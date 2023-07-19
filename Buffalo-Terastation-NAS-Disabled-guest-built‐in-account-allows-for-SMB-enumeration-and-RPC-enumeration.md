@@ -1,4 +1,4 @@
-Write up was sent to security@buffaloamericas.com on April 20th, 2023 requesting validation of intended functionality. Support replied to email after several attempts to contact them with the solution to change the minimum negotiation version from default SMBv1 to SMBv2-SMBv3. This does nothing to prevent an attacker to authenticate to the NAS with the built-in guest user account even if it is disabled in the UI via RPC. An attacker can then enumerate the host. 
+Write up was sent to security@buffaloamericas.com on April 20th, 2023 requesting validation of intended functionality. Support replied to email after several attempts to contact them with the solution to change the minimum negotiation version from default SMBv1 to SMBv2-SMBv3. This does nothing to prevent an attacker to authenticate to the NAS with the built-in guest user account even if it is disabled in the UI. An attacker can then enumerate the host. 
 
 The following was tested on firmware version: 5:00-0.07 using a Buffalo Terastation TS5410R. Other models may be affected, no idea how far back in firmware versions this extends.
 
