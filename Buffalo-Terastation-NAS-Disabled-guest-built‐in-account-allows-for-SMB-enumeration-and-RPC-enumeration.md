@@ -5,6 +5,7 @@ The following was tested on firmware version: 5:00-0.07 using a Buffalo Terastat
 ![image](https://github.com/bcross520/bcross520.github.io/assets/140003950/abb88559-9aad-43db-896b-3febe2c99f49)
 
 1. When you have the built-in guest account disabled, you can still authenticate to the device and enumerate information off the NAS.
+
 ![1](https://github.com/bcross520/bcross520.github.io/assets/140003950/75d0c20a-c60d-484f-b7b7-a46746fed974)
 
 2. Enumerate all Shares via smbclient using the guest account (even though it’s disabled). Using the built admin account or local user accounts do not allow for this same access.
