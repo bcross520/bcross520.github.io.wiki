@@ -37,7 +37,7 @@ The following was tested on firmware version: 5:00-0.07 using a Buffalo Terastat
 
 So if the builtin guest user account is disabled in the UI of the NAS, that should also mean the guest account cannot be used for enumeration. No other accounts allow for this access. The built-in admin account or any manually created local user accounts do not allow for authentication using smbclient or rpcclient applications.
 
-While the guest account and SMBv1 are default settings, the vendor has acknowledged disabling the guest account in the web application UI still allows authentication. The vendor's solution was to disable SMBv1, which still doesn't address the vulnerability of 
+While the guest account and SMBv1 are default settings, the vendor has acknowledged disabling the guest account in the web application UI still allows authentication. The vendor's solution was to disable SMBv1, which still doesn't address the vulnerability. 
 
 The current disabled guest functionality violates the following MITRE ATT&CK framework Techniques:
 
