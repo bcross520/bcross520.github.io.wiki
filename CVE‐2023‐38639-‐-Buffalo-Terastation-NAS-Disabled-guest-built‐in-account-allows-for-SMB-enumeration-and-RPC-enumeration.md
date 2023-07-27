@@ -1,5 +1,7 @@
 Write up was sent to security@buffaloamericas.com on April 20th, 2023 requesting validation of intended functionality. Support replied to email after several attempts to contact them with the solution to change the minimum negotiation version from default SMBv1 to SMBv2-SMBv3. This does nothing to prevent an attacker to authenticate to the NAS with the built-in guest user account even if it is disabled in the UI. An attacker can then enumerate the host. 
 
+**Update** - On July 27 2023, Buffalo America engineering team confirmed the disabled guest account useability is unintended functionality. Buffalo plans to address this issue in a future firmware release around October 2023. CVE-2023-38639 has been issued.
+
 The following was tested on firmware version: 5:00-0.07 using a Buffalo Terastation TS5410R. Other models may be affected, no idea how far back in firmware versions this extends.
 
 ![image](https://github.com/bcross520/bcross520.github.io/assets/140003950/abb88559-9aad-43db-896b-3febe2c99f49)
@@ -64,7 +66,7 @@ Permission Groups Discovery
         T1069.001 Local Groups
         T1069.002 Domain Groups
 
-
+Current mitigating controls would be to segment the NAS on your network behind a firewall limiting access to SMB/RPC ports from the masses. 
 
 
 
