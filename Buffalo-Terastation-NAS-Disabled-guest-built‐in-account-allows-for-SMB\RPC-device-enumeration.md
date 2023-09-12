@@ -2,7 +2,7 @@ Write up was sent to security@buffaloamericas.com on April 20th, 2023 requesting
 
 **Update** - On July 27, 2023, Buffalo America engineering team confirmed the disabled guest account useability is unintended functionality. Buffalo plans to address this issue in a future firmware release around October 2023.
 
-On September 1, 2023, Mitre assigned CVE-2023-39620 to this vulnerability.  
+On September 1, 2023, NIST assigned CVE-2023-39620 to this vulnerability.  
 
 The following was tested on firmware version: 5:00-0.07 using a Buffalo Terastation TS5410R. Other models may be affected, no idea how far back in firmware versions this extends.
 
