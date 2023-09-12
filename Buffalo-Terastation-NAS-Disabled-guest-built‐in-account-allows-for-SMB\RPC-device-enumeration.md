@@ -4,7 +4,7 @@ Write up was sent to security@buffaloamericas.com on April 20th, 2023 requesting
 
 On September 1, 2023, NIST assigned CVE-2023-39620 to this vulnerability.  
 
-The following was tested on firmware version: 5:00-0.07 using a Buffalo Terastation TS5410R. Other models may be affected, no idea how far back in firmware versions this extends.
+The following was tested on firmware version: 5.00-0.07 using a Buffalo Terastation TS5410R. Other models may be affected, no idea how far back in firmware versions this extends.
 
 ![image](https://github.com/bcross520/bcross520.github.io/assets/140003950/abb88559-9aad-43db-896b-3febe2c99f49)
 
